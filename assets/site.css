@@ -451,3 +451,21 @@ footer{padding:36px 0 44px;border-top:1px solid var(--line);margin-top:20px}
 .simcta .sb{display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-size:13px;font-weight:700;color:#C0392B}
 .simcta .sb i{font-style:normal;transition:transform .35s var(--ease)}
 .simcta:hover .sb i{transform:translateX(4px)}
+/* ---------- 非任课老师 ---------- */
+.staffcard{display:grid;grid-template-columns:190px 1fr;gap:clamp(20px,3vw,32px);margin-top:clamp(20px,3vw,30px);
+  padding:clamp(18px,2.4vw,26px);border-radius:26px;background:rgba(255,255,255,.66);
+  border:1px solid rgba(255,255,255,.92);backdrop-filter:blur(20px) saturate(175%);
+  box-shadow:0 24px 50px -36px rgba(11,15,20,.6), inset 0 1px 0 #fff}
+.staffcard .plate{aspect-ratio:4/4.6;border-radius:20px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#8FA8FF,#B79CFF 55%,#FFB79C);color:#fff;font-weight:900;
+  font-size:clamp(56px,7vw,96px);letter-spacing:-.03em;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.staffcard .sc-k{font-family:var(--mono);font-size:9px;letter-spacing:.16em;color:var(--ink3)}
+.staffcard h3{font-size:clamp(24px,2.8vw,34px);font-weight:900;letter-spacing:-.03em;margin-top:8px}
+.staffcard p{margin-top:12px;font-size:14px;line-height:1.95;color:var(--ink2)}
+.staffcard ul{list-style:none;margin-top:14px;border-top:1px solid var(--line)}
+.staffcard li{padding:9px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--ink2);display:flex;gap:10px}
+.staffcard li::before{content:"—";color:var(--ink3)}
+.staffcard .sc-src{margin-top:14px;font-family:var(--mono);font-size:10px;line-height:1.9;color:var(--ink3)}
+.staffcard .sc-src a{color:var(--ink2);border-bottom:1px solid rgba(11,15,20,.18)}
+.staffcard .sc-src a:hover{color:var(--accent);border-color:var(--accent)}
+@media (max-width:760px){.staffcard{grid-template-columns:1fr}.staffcard .plate{max-width:170px;aspect-ratio:4/4.4}}
