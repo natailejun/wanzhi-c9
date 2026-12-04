@@ -22,7 +22,7 @@
     },
     caowenxian: {
       no: '02', name: '曹文宪', subject: '数学', role: '数学',
-      img: null, glyph: '曹',
+      img: 'assets/cao/square.jpg', glyph: '曹', simulator: true,
       bio: [
         '2023 年 9 月，芙蓉校区第一次公开课，九大学科同时开讲。数学组那节《高考压轴题——导数的应用》是他上的。',
         '学校的评课记录写得挺具体：导数大汇总、回归教材、课堂导入自然，还专门记了一个词——「六脉神剑」，幽默风趣，起点低，立意高。'
@@ -265,7 +265,7 @@
     detail.innerHTML =
       '<div class="port r">' +
         '<div class="frame">' + port + '</div>' +
-        '<div class="cap">' + (d.img ? '图源学校官网 / 招生简章' : '学校未公开照片 · 以姓氏代') + '</div>' +
+        '<div class="cap">' + (d.simulator ? '图源：本人的梗图 · 见下方模拟器' : (d.img ? '图源学校官网 / 招生简章' : '学校未公开照片 · 以姓氏代')) + '</div>' +
       '</div>' +
       '<div class="info r" style="--d:.08s">' +
         '<div class="no">' + d.no + ' / ' + d.subject + '</div>' +
@@ -278,6 +278,14 @@
             }).join('') + '</ul>'
           : '') +
         (d.quote ? '<blockquote>' + d.quote + '<cite>— ' + d.cite + '</cite></blockquote>' : '<p class="note" style="margin-top:26px">出处：' + d.cite + '</p>') +
+        (d.simulator
+          ? '<a class="simcta" href="cao.html">' +
+              '<span class="sk">EXPERIMENT 01 · 互动装置</span>' +
+              '<span class="st">滑动变阻器</span>' +
+              '<span class="sd">把滑片从 1 推到 30，看曹老师如何从班主任变成宇宙常数。</span>' +
+              '<span class="sb">进入模拟器 <i>→</i></span>' +
+            '</a>'
+          : '') +
         '<div class="tnav">' +
           '<a href="teacher.html?t=' + prev + '"><span class="k">← 上一位</span><b>' + TEACHERS[prev].name + '</b></a>' +
           '<a class="next" href="teacher.html?t=' + next + '"><span class="k">下一位 →</span><b>' + TEACHERS[next].name + '</b></a>' +

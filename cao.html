@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>滑动变阻器 · 曹文宪强度校准仪</title>
+<meta name="description" content="曹文宪强度校准仪：拖动滑片，从普通班主任一路进化到宇宙之主。">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/cao.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232B55FF'/%3E%3Cstop offset='.55' stop-color='%23B06CFF'/%3E%3Cstop offset='1' stop-color='%23FF9E7A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='system-ui' font-size='24' font-weight='bold' fill='%23fff' text-anchor='middle'%3EC9%3C/text%3E%3C/svg%3E">
+</head>
+<body class="cao-page">
+<div class="curtain"></div>
+
+<header class="nav">
+  <div class="bar">
+    <a class="logo" href="index.html"><span class="mk">C9</span><span class="t">合肥皖智高复<em>/</em>顶流班</span></a>
+    <nav class="menu">
+      <a href="teachers.html" class="on">老师</a>
+      <a href="scores.html">成绩</a>
+      <a href="rules.html">规矩</a>
+      <a href="visit.html">地址</a>
+    </nav>
+    <div class="meta">CALIBRATOR</div>
+    <button class="burger" aria-label="菜单"><i></i><i></i></button>
+  </div>
+</header>
+<div class="drawer">
+  <a href="teachers.html"><span>01</span>老师</a>
+  <a href="scores.html"><span>02</span>成绩</a>
+  <a href="rules.html"><span>03</span>规矩</a>
+  <a href="visit.html"><span>04</span>地址</a>
+</div>
+
+<main>
+  <div class="wrap">
+
+    <div class="cao-top">
+      <a class="back" href="teacher.html?t=caowenxian">← 曹文宪</a>
+      <div class="cao-kicker">CAO WENXIAN &nbsp;/&nbsp; INTENSITY CALIBRATOR</div>
+      <h1>滑动变阻器</h1>
+      <p class="cao-sub">把滑片从左边推到右边，观察一个人如何从班主任变成宇宙常数。<br>共 30 档，每一档都记录在案。</p>
+      <div class="cao-readout">
+        <span class="k">CURRENT&nbsp;LEVEL</span>
+        <span class="n"><b id="lv">1</b><i>/&nbsp;30</i></span>
+        <span class="tag" id="stageTag">PHASE Ⅰ</span>
+      </div>
+    </div>
+
+    <section class="stage">
+      <figure class="portrait" id="portrait">
+        <div class="pimgs" id="pimgs">
+          <img src="assets/cao/l01.jpg" alt="曹文宪 1 级" data-a="1">
+          <img src="assets/cao/l08.jpg" alt="曹文宪 8 级" data-a="8">
+          <img src="assets/cao/l15.jpg" alt="曹文宪 15 级" data-a="15">
+          <img src="assets/cao/l21.jpg" alt="曹文宪 21 级" data-a="21">
+          <img src="assets/cao/l27.jpg" alt="曹文宪 27 级" data-a="27">
+          <img src="assets/cao/l30.jpg" alt="曹文宪 30 级" data-a="30">
+        </div>
+        <div class="pglow" id="pglow"></div>
+        <div class="pscan"></div>
+        <figcaption class="pcap">
+          <div class="l1"><span class="idx" id="capIdx">01</span><span id="capName">普通班主任</span></div>
+          <div class="l2" id="capDesc">粉笔头是他的主要武器。</div>
+        </figcaption>
+      </figure>
+
+      <aside class="side">
+        <div class="gauge">
+          <div class="gh"><span>强度 / STRENGTH</span><span id="gaugeNum">1</span></div>
+          <div class="gtrack"><div class="gfill" id="gfill"></div><div class="gticks" id="gticks"></div></div>
+          <div class="gl"><span>MIN · 班主任</span><span>MAX · 宇宙</span></div>
+        </div>
+
+        <div class="metrics">
+          <div class="m"><span class="k">社区暴走指数</span><span class="v" id="burst">—</span><span class="s">向下 5792 / 向上 1995</span></div>
+          <div class="m"><span class="k">课堂压制力</span><span class="v" id="pressure">—</span><span class="s">后排自动坐直</span></div>
+          <div class="m"><span class="k">粉笔消耗</span><span class="v" id="chalk">—</span><span class="s">单位：支 / 天</span></div>
+        </div>
+
+        <div class="side-note">
+          <span class="dot"></span><span id="status">SIGNAL STABLE</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="ctrl">
+      <div class="slider-wrap">
+        <div class="track"><div class="fill" id="fill"></div></div>
+        <input id="range" type="range" min="1" max="30" step="1" value="1" aria-label="强度调节">
+        <div class="ticks" id="ticks"></div>
+      </div>
+      <div class="ctrl-foot">
+        <div class="hint">拖动滑片&nbsp;·&nbsp;点刻度直达&nbsp;·&nbsp;<kbd>←</kbd><kbd>→</kbd> 微调</div>
+        <div class="jumps">
+          <button class="jbtn" data-jump="1">归零</button>
+          <button class="jbtn" data-jump="8">大智者</button>
+          <button class="jbtn" data-jump="15">大将军</button>
+          <button class="jbtn" data-jump="21">得道高僧</button>
+          <button class="jbtn" data-jump="27">宙级战神</button>
+          <button class="jbtn jmax" data-jump="30">MAX</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panels">
+      <div class="rcard curve-panel">
+        <header><span>强度曲线 / INTENSITY CURVE</span><span class="mono" id="curveVal">1.0</span></header>
+        <svg id="curve" viewBox="0 0 620 170" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="fadeRed" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#E4472F" stop-opacity=".28"/>
+              <stop offset="1" stop-color="#E4472F" stop-opacity="0"/>
+            </linearGradient>
+            <clipPath id="clip"><rect id="clipRect" x="0" y="0" width="0" height="170"/></clipPath>
+          </defs>
+          <g class="grid" id="grid"></g>
+          <path id="area" fill="url(#fadeRed)" d=""></path>
+          <path id="lineFull" class="line-full" d=""></path>
+          <path id="lineOn" class="line-on" clip-path="url(#clip)" d=""></path>
+          <line id="marker" class="marker" x1="0" y1="0" x2="0" y2="170"></line>
+          <circle id="dot" class="dot" r="4.5" cx="0" cy="0"></circle>
+        </svg>
+        <div class="xaxis"><span>01</span><span>08</span><span>15</span><span>21</span><span>27</span><span>30</span></div>
+      </div>
+
+      <div class="rcard eval-panel">
+        <header><span>当前评价 / ASSESSMENT</span><span class="mono" id="evalNo">NO.01</span></header>
+        <p class="evaltext" id="evaltext">战斗力有限，主要威胁来自后门玻璃上的那张脸。</p>
+        <ul class="facts" id="facts"></ul>
+      </div>
+    </section>
+
+    <div class="cao-foot">
+      <span>C9 顶流班 · 曹文宪强度校准仪</span>
+      <span>v1.0 · 30 档 · 非官方，纯属娱乐</span>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><b>C9 顶流班</b> · 合肥皖智高复补习学校</span>
+    <span><a href="https://github.com/natailejun/wanzhi-c9" target="_blank" rel="noopener">GitHub ↗</a> · 2026</span>
+  </div>
+</footer>
+<script src="assets/cao.js"></script>
+</body>
+</html>
