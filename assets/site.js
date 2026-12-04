@@ -252,6 +252,7 @@
       window.location.replace('teachers.html');
       return;
     }
+    if (d.simulator) { window.location.replace('cao.html'); return; }
     var idx = ORDER.indexOf(key);
     var prev = ORDER[(idx - 1 + ORDER.length) % ORDER.length];
     var next = ORDER[(idx + 1) % ORDER.length];
