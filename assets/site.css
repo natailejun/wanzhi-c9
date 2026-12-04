@@ -345,6 +345,8 @@ h2 em{font-style:normal;background:linear-gradient(120deg,#2B55FF,#B06CFF 60%,#F
 .say figure::before{content:"「";position:absolute;left:14px;top:2px;font-size:30px;color:rgba(43,85,255,.28);line-height:1}
 .say p{font-size:15px;font-weight:600;line-height:1.8;padding-left:12px;letter-spacing:-.01em}
 .say figcaption{margin-top:12px;padding-left:12px;font-family:var(--mono);font-size:9px;letter-spacing:.12em;color:var(--ink3)}
+.say figcaption a{color:inherit;border-bottom:1px solid rgba(11,15,20,.16);padding-bottom:1px;transition:color .3s,border-color .3s}
+.say figcaption a:hover{color:var(--accent);border-color:var(--accent)}
 
 /* ---------- 地址 ---------- */
 .vphoto{position:relative;margin-top:clamp(24px,3vw,36px);border-radius:30px;overflow:hidden;
